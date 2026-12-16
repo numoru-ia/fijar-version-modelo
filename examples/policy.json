@@ -1,0 +1,7 @@
+{
+  "tools": {
+    "get_customer": { "kind": "read" },
+    "get_stock": { "kind": "read" },
+    "create_order": { "kind": "write", "key_fields": ["customer", "sku", "qty"] }
+  }
+}

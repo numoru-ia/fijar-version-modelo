@@ -1,0 +1,5 @@
+{"id":"extract-invoice-total","prompt":"extract: 1840.50","expect":"{\"value\":\"1840.50\"}","must_pass":true}
+{"id":"extract-rfc","prompt":"extract: XAXX010101000","expect":"{\"value\":\"XAXX010101000\"}"}
+{"id":"extract-date","prompt":"extract: 2026-12-14","expect":"{\"value\":\"2026-12-14\"}"}
+{"id":"extract-sku","prompt":"extract: SKU-1","expect":"{\"value\":\"SKU-1\"}"}
+{"id":"smoke","prompt":"ping","expect":"ok"}
